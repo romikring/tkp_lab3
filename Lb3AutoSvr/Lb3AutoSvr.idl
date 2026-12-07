@@ -1,0 +1,62 @@
+// Lb3AutoSvr.idl : IDL source for Lb3AutoSvr
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (Lb3AutoSvr.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(3bc55a83-c5a6-4639-aa30-e000d50eb622),
+	dual,
+	nonextensible,
+	pointer_default(unique)
+]
+interface IMyMath : IDispatch
+{
+	[id(1), helpstring("Summarizing")]
+	HRESULT Add([in] LONG x, [in] LONG y, [out, retval] LONG* z);
+	
+	[id(2), helpstring("Substracting")]
+	HRESULT Sub([in] LONG x, [in] LONG y, [out, retval] LONG* z);
+	
+	[id(3), helpstring("Multiplying")]
+	HRESULT Mul([in] LONG x, [in] LONG y, [out, retval] LONG* z);
+
+	[propget, id(4)] HRESULT Param1([out, retval] LONG* pVal);
+	[propput, id(4)] HRESULT Param1([in] LONG newVal);
+};
+
+[
+	object,
+	uuid(6FF92DA4-71C4-4EC7-99BF-DB9EEE813760),
+	dual,
+	nonextensible,
+	pointer_default(unique)
+]
+interface IVer : IDispatch
+{
+	[id(1), helpstring("Greteeng")]
+	HRESULT GetAuthor([in] const BSTR name, [out, retval] BSTR* msg);
+};
+
+[
+	uuid(c502e2dc-fec7-43e7-a40f-c31b7b13ac76),
+	version(1.0),
+]
+library Lb3AutoSvrLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(f88be472-2b54-441c-883a-212455f1e017)
+	]
+	coclass MyMath
+	{
+		[default] interface IMyMath;
+		interface IVer;
+	};
+};
+
+import "shobjidl.idl";

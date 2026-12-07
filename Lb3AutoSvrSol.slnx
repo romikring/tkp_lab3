@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ClientCpp/ClientCpp.vcxproj" />
+  <Project Path="ClientCsh/ClientCsh.csproj" />
+  <Project Path="ClientCshDin/ClientCshDin.csproj" />
+  <Project Path="Lb3AutoSvr/Lb3AutoSvr.vcxproj" />
+  <Project Path="Lb3AutoSvrPS/Lb3AutoSvrPS.vcxproj">
+    <BuildDependency Project="Lb3AutoSvr/Lb3AutoSvr.vcxproj" />
+    <Build Solution="*|x64" Project="false" />
+    <Build Solution="*|x86" Project="false" />
+  </Project>
+  <Project Path="Lb3ClientVB/Lb3ClientVB.vbproj" />
+</Solution>

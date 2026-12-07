@@ -1,0 +1,26 @@
+HKCR
+{
+	Lb3AutoSvr.MyMath.1 = s 'MyMath class'
+	{
+		CLSID = s '{f88be472-2b54-441c-883a-212455f1e017}'
+	}
+	Lb3AutoSvr.MyMath = s 'MyMath class'
+	{		
+		CurVer = s 'Lb3AutoSvr.MyMath.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {f88be472-2b54-441c-883a-212455f1e017} = s 'MyMath class'
+		{
+			ProgID = s 'Lb3AutoSvr.MyMath.1'
+			VersionIndependentProgID = s 'Lb3AutoSvr.MyMath'
+			ForceRemove Programmable
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{c502e2dc-fec7-43e7-a40f-c31b7b13ac76}'
+			Version = s '1.0'
+		}
+	}
+}
