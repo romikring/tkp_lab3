@@ -37,6 +37,13 @@ Partial Class Form1
         Me.Label4 = New System.Windows.Forms.Label()
         Me.Label5 = New System.Windows.Forms.Label()
         Me.Label6 = New System.Windows.Forms.Label()
+        Me.F63_Lbl = New System.Windows.Forms.Label()
+        Me.F62_Lbl = New System.Windows.Forms.Label()
+        Me.F61_Lbl = New System.Windows.Forms.Label()
+        Me.Label10 = New System.Windows.Forms.Label()
+        Me.Label11 = New System.Windows.Forms.Label()
+        Me.Label12 = New System.Windows.Forms.Label()
+        Me.Fun_Btn = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'txtOp1
@@ -164,11 +171,81 @@ Partial Class Form1
         Me.Label6.TabIndex = 12
         Me.Label6.Text = "Time 1"
         '
+        'F63_Lbl
+        '
+        Me.F63_Lbl.AutoSize = True
+        Me.F63_Lbl.Location = New System.Drawing.Point(155, 278)
+        Me.F63_Lbl.Name = "F63_Lbl"
+        Me.F63_Lbl.Size = New System.Drawing.Size(14, 16)
+        Me.F63_Lbl.TabIndex = 15
+        Me.F63_Lbl.Text = "?"
+        '
+        'F62_Lbl
+        '
+        Me.F62_Lbl.AutoSize = True
+        Me.F62_Lbl.Location = New System.Drawing.Point(155, 243)
+        Me.F62_Lbl.Name = "F62_Lbl"
+        Me.F62_Lbl.Size = New System.Drawing.Size(14, 16)
+        Me.F62_Lbl.TabIndex = 16
+        Me.F62_Lbl.Text = "?"
+        '
+        'F61_Lbl
+        '
+        Me.F61_Lbl.AutoSize = True
+        Me.F61_Lbl.Location = New System.Drawing.Point(155, 208)
+        Me.F61_Lbl.Name = "F61_Lbl"
+        Me.F61_Lbl.Size = New System.Drawing.Size(14, 16)
+        Me.F61_Lbl.TabIndex = 17
+        Me.F61_Lbl.Text = "?"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Location = New System.Drawing.Point(31, 278)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(85, 16)
+        Me.Label10.TabIndex = 18
+        Me.Label10.Text = "Fun63(2,35) ="
+        '
+        'Label11
+        '
+        Me.Label11.AutoSize = True
+        Me.Label11.Location = New System.Drawing.Point(31, 243)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(118, 16)
+        Me.Label11.TabIndex = 19
+        Me.Label11.Text = "Fun62(18, 19, 24) = "
+        '
+        'Label12
+        '
+        Me.Label12.AutoSize = True
+        Me.Label12.Location = New System.Drawing.Point(31, 208)
+        Me.Label12.Name = "Label12"
+        Me.Label12.Size = New System.Drawing.Size(109, 16)
+        Me.Label12.TabIndex = 20
+        Me.Label12.Text = "Fun61(110, 227) ="
+        '
+        'Fun_Btn
+        '
+        Me.Fun_Btn.Location = New System.Drawing.Point(334, 271)
+        Me.Fun_Btn.Name = "Fun_Btn"
+        Me.Fun_Btn.Size = New System.Drawing.Size(100, 23)
+        Me.Fun_Btn.TabIndex = 21
+        Me.Fun_Btn.Text = "Fun Calc"
+        Me.Fun_Btn.UseVisualStyleBackColor = True
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(492, 193)
+        Me.ClientSize = New System.Drawing.Size(492, 312)
+        Me.Controls.Add(Me.Fun_Btn)
+        Me.Controls.Add(Me.Label12)
+        Me.Controls.Add(Me.Label11)
+        Me.Controls.Add(Me.Label10)
+        Me.Controls.Add(Me.F61_Lbl)
+        Me.Controls.Add(Me.F62_Lbl)
+        Me.Controls.Add(Me.F63_Lbl)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label5)
         Me.Controls.Add(Me.Label6)
@@ -206,4 +283,11 @@ Partial Class Form1
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
     Friend WithEvents Label6 As Label
+    Friend WithEvents F63_Lbl As Label
+    Friend WithEvents F62_Lbl As Label
+    Friend WithEvents F61_Lbl As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Fun_Btn As Button
 End Class

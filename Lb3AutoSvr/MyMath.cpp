@@ -66,8 +66,36 @@ STDMETHODIMP CMyMath::put_Param1(LONG newVal)
 STDMETHODIMP CMyMath::GetAuthor(const BSTR name, BSTR* msg)
 {
 	CComBSTR messageBSTR("Welcome, ");
-	messageBSTR.Append(name);
-	*msg = messageBSTR;
+	if (FAILED(messageBSTR.Append(name))) {
+		return S_FALSE;
+	}
+	*msg = messageBSTR.Detach();
+
+	return S_OK;
+}
+
+STDMETHODIMP CMyMath::Fun61(int a, int b, FLOAT* result)
+{
+	*result = static_cast<float>(a + b);
+
+	return S_OK;
+}
+
+STDMETHODIMP CMyMath::Fun62(int x, int y, int z, FLOAT* square)
+{
+	if (x + y <= z || x + z <= y || y + z <= x) {
+		return Error("Должно выполняться математическое сравнение сторон для треугольника");
+	}
+
+	double p = (x + y + z) / 2.0;
+	*square = static_cast<float>(sqrt(p * (p - x) * (p - y) * (p - z)));
+
+	return S_OK;
+}
+
+STDMETHODIMP CMyMath::Fun63(DOUBLE in, DOUBLE* out)
+{
+	*out = pow(in, 5);
 
 	return S_OK;
 }

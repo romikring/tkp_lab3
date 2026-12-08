@@ -27,6 +27,15 @@ interface IMyMath : IDispatch
 
 	[propget, id(4)] HRESULT Param1([out, retval] LONG* pVal);
 	[propput, id(4)] HRESULT Param1([in] LONG newVal);
+
+	[id(5), helpstring("Just another SUM method")]
+	HRESULT Fun61([in] int a, [in] int b, [out, retval] FLOAT* result);
+
+	[id(6), helpstring("Triangle square")]
+	HRESULT Fun62([in] int x, [in] int y, [in] int z, [out, retval] FLOAT* square);
+
+	[id(7), helpstring("pow 5")]
+	HRESULT Fun63([in] DOUBLE in, [out, retval] DOUBLE* out);
 };
 
 [

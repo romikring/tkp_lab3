@@ -26,11 +26,23 @@ namespace ClientCsh
 
             res = myMath.Sub(10, 20);
             Console.WriteLine(res);
+
+            Console.WriteLine();
+
+            double result = myMath.Fun61(10, 20);
+            Console.WriteLine("Fun61(10, 20) = {0}", result);
+
+            result = myMath.Fun62(18, 19, 25);
+            Console.WriteLine("Fun62(18, 19, 25) = {0}", result);
+
+            result = myMath.Fun63(3.33);
+            Console.WriteLine("Fun63(3.33) = {0}", result);
+
             Console.ReadLine();
 
             // IVer interface
             IVer pIver = obj as IVer;
-            Console.WriteLine(pIver.GetAuthor("TTTT"));
+            Console.WriteLine(pIver.GetAuthor("Roman Habrusionok"));
             Console.ReadLine();
 
             Marshal.ReleaseComObject(obj);

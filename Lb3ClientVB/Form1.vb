@@ -44,4 +44,13 @@ Public Class Form1
 
         txtTime2.Text = (DateTime.Now - Start).TotalMilliseconds
     End Sub
+
+    Private Sub Fun_Btn_Click(sender As Object, e As EventArgs) Handles Fun_Btn.Click
+        Dim obj As Lb3AutoSvrLib.MyMath
+        obj = New Lb3AutoSvrLib.MyMath
+
+        F61_Lbl.Text = obj.Fun61(110, 227)
+        F62_Lbl.Text = obj.Fun62(18, 19, 24)
+        F63_Lbl.Text = obj.Fun63(2.35)
+    End Sub
 End Class

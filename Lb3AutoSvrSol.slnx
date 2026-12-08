@@ -4,14 +4,17 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ClientCpp/ClientCpp.vcxproj" />
-  <Project Path="ClientCsh/ClientCsh.csproj" />
-  <Project Path="ClientCshDin/ClientCshDin.csproj" />
+  <Project Path="CalendarCpp/CalendarCpp.vcxproj" Id="328d6952-3d42-4cbe-8d1e-ae7b8ac900c9" />
+  <Project Path="CalendarCsh/CalendarCsh.csproj" Id="31f3f10b-27c3-4ef3-84c0-a5f150701596" />
+  <Project Path="CalendarVB/CalendarVB.vbproj" Id="9e45e435-95dd-40c6-a8bd-350827b5d1ac" />
+  <Project Path="ClientCpp/ClientCpp.vcxproj" Id="e7b5437d-36f0-4e83-a1d6-fc3f2f6d71bc" />
+  <Project Path="ClientCsh/ClientCsh.csproj" Id="cce67ac9-b80f-41b3-a9ed-aeb72c29b0b0" />
+  <Project Path="ClientCshDin/ClientCshDin.csproj" Id="b28c6164-b0fb-467e-a20e-2b72a99d09ec" />
   <Project Path="Lb3AutoSvr/Lb3AutoSvr.vcxproj" />
   <Project Path="Lb3AutoSvrPS/Lb3AutoSvrPS.vcxproj">
     <BuildDependency Project="Lb3AutoSvr/Lb3AutoSvr.vcxproj" />
     <Build Solution="*|x64" Project="false" />
     <Build Solution="*|x86" Project="false" />
   </Project>
-  <Project Path="Lb3ClientVB/Lb3ClientVB.vbproj" />
+  <Project Path="Lb3ClientVB/Lb3ClientVB.vbproj" Id="df8a132d-c9ba-4b64-be4e-efc8fc8fe85b" />
 </Solution>

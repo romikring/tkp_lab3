@@ -62,6 +62,10 @@ public:
 	STDMETHOD(Mul)(LONG x, LONG y, LONG* z);
 	STDMETHOD(get_Param1)(LONG* pVal);
 	STDMETHOD(put_Param1)(LONG newVal);
+	STDMETHOD(Fun61)(int a, int b, FLOAT* result);
+	STDMETHOD(Fun62)(int x, int y, int z, FLOAT* square);
+	STDMETHOD(Fun63)(DOUBLE in, DOUBLE* out);
+
 	STDMETHOD(GetAuthor)(const BSTR name, BSTR *msg);
 };
 
